@@ -299,3 +299,20 @@ with c3:
         The model was never trained on this style, so it struggles.
     </div>
     """, unsafe_allow_html=True)
+
+
+# =========================
+# Footer
+# =========================
+st.markdown("""
+<div style="
+    text-align: center;
+    color: #777;
+    font-size: 0.8rem;
+    padding: 25px 0 10px 0;
+    border-top: 1px solid #222240;
+    margin-top: 30px;
+">
+    © 2026 Elias Bcheraui. All rights reserved.
+</div>
+""", unsafe_allow_html=True)
