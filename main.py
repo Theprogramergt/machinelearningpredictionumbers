@@ -153,7 +153,7 @@ def predict_digit(model, img: Image.Image):
 # UI
 # =========================
 st.markdown('<p class="big-title">DIGIT PREDICTOR</p>', unsafe_allow_html=True)
-st.markdown('<p class="subtitle">AI in Robotics — CNN trained on MNIST</p>', unsafe_allow_html=True)
+st.markdown('<p class="subtitle"></p>', unsafe_allow_html=True)
 st.markdown("---")
 
 with st.spinner("🧠 Training model on MNIST... (first load only, ~1-2 minutes)"):
